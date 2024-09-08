@@ -1,0 +1,7 @@
+# PROYECTO BI
+## CÓDIGO [Notebook](https://github.com/BorisNRR/Proyecto-BI/blob/main/UNFPA.ipynb)
+## DOCUMENTO CON ENTREGABLES DEL ENUNCIADO [Documento Etapa 1](https://github.com/BorisNRR/Proyecto-BI/blob/main/Proyecto%20BI%20-%20Etapa%201.pdf)
+## DATOS PREPROCESADOS [Preprocesados](https://github.com/BorisNRR/Proyecto-BI/blob/main/ODScat_345_preprocesado.xlsx)
+## PREDICCIONES SOBRE DATOS DE PRUEBA [Predicciones](https://github.com/BorisNRR/Proyecto-BI/blob/main/PruebasODS_Predicciones.xlsx)
+## DATOS ENTRENAMIENTO MODELO [Datos Entrenamiento](https://github.com/BorisNRR/Proyecto-BI/blob/main/ODScat_345.xlsx)
+## DATOS PRUEBA PRE-PREDICCIÓN [Datos Prueba Pre-Predicción](https://github.com/BorisNRR/Proyecto-BI/blob/main/TestODScat_345.xlsx)
