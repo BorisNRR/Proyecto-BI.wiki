@@ -5,3 +5,4 @@
 ## PREDICCIONES SOBRE DATOS DE PRUEBA [Predicciones](https://github.com/BorisNRR/Proyecto-BI/blob/main/PruebasODS_Predicciones.xlsx)
 ## DATOS ENTRENAMIENTO MODELO [Datos Entrenamiento](https://github.com/BorisNRR/Proyecto-BI/blob/main/ODScat_345.xlsx)
 ## DATOS PRUEBA PRE-PREDICCIÓN [Datos Prueba Pre-Predicción](https://github.com/BorisNRR/Proyecto-BI/blob/main/TestODScat_345.xlsx)
+## VIDEO EXPLICACIÓN PROYECTO [Video Explicación](https://www.youtube.com/watch?v=k1BGYlHi7Xo)
