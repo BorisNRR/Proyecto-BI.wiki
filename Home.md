@@ -7,5 +7,5 @@
 ### DATOS PRUEBA PRE-PREDICCIÓN [Datos Prueba Pre-Predicción](https://github.com/BorisNRR/Proyecto-BI/blob/main/TestODScat_345.xlsx)
 ### VIDEO EXPLICACIÓN PROYECTO [Video Explicación](https://www.youtube.com/watch?v=k1BGYlHi7Xo)
 ## PROYECTO BI - ETAPA 2
-### DOCUMENTO
+### DOCUMENTO [Documento Etapa 2](https://github.com/BorisNRR/Proyecto-BI/blob/main/Proyecto%20-%20Etapa%202.pdf)
 ### API [Repo API](https://github.com/BorisNRR/Proyecto1Etapa2---API)
